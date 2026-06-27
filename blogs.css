@@ -1,0 +1,210 @@
+/* =====================
+   GLOBAL STYLING
+===================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background-color:rgb(230,238,200);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    line-height:1.9;
+    color:#333;
+}
+
+/* =====================
+   NAVIGATION
+===================== */
+
+nav{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:#333;
+    color:white;
+    padding:20px 60px;
+    z-index:1000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+nav h2{
+    font-size:1.6rem;
+    letter-spacing:1px;
+}
+
+/* =====================
+   MAIN BLOG SECTION
+===================== */
+
+#Blogs{
+    max-width:1200px;
+    margin:auto;
+    padding:140px 60px 80px;
+}
+
+/* =====================
+   MAIN TITLE
+===================== */
+
+#Blogs h1{
+    text-align:center;
+    font-size:3rem;
+    margin-bottom:70px;
+    color:#222;
+    text-shadow:
+    2px 2px 5px rgba(0,0,0,0.15);
+}
+
+/* =====================
+   ARTICLE SECTIONS
+===================== */
+
+#Blogs > div > div,
+#Blogs > div > p{
+    margin-bottom:25px;
+}
+
+#Blogs > div{
+    margin-bottom:80px;
+}
+
+/* =====================
+   HEADINGS
+===================== */
+
+h3{
+    color:rgb(78,156,224);
+    font-size:2rem;
+    margin-bottom:20px;
+
+    text-shadow:
+    3px 4px 6px rgba(0,0,0,0.2);
+
+    transition:0.4s ease;
+}
+
+h3:hover{
+    color:aliceblue;
+    transform:translateY(-2px);
+}
+.intro{
+    text-align:center;
+    max-width:800px;
+    margin:0 auto 60px;
+    font-size:1.2rem;
+    color:#555;
+}
+/* =====================
+   PARAGRAPHS
+===================== */
+
+p{
+    text-align:justify;
+    font-size:1.1rem;
+    color:#444;
+}
+
+/* =====================
+   FIRST SECTION
+===================== */
+
+.topic1{
+    display:flex;
+    gap:40px;
+    align-items:flex-start;
+    margin-top:25px;
+}
+
+.text{
+    flex:1;
+}
+
+#image{
+    flex:1;
+    padding-top:20px;
+}
+
+.second-paragraph{
+    text-align:justify;
+}
+
+/* =====================
+   CARD EFFECT
+===================== */
+
+#Blogs > div{
+    background:rgba(255,255,255,0.35);
+    padding:35px;
+    border-radius:15px;
+
+    box-shadow:
+    0 6px 15px rgba(0,0,0,0.08);
+
+    backdrop-filter:blur(4px);
+
+    transition:0.3s ease;
+}
+
+#Blogs > div:hover{
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* =====================
+   RESPONSIVE DESIGN
+===================== */
+
+@media(max-width:900px){
+
+    #Blogs{
+        padding:130px 30px 50px;
+    }
+
+    .topic1{
+        flex-direction:column;
+    }
+
+    #Blogs h1{
+        font-size:2.2rem;
+    }
+
+    h3{
+        font-size:1.6rem;
+    }
+
+    nav{
+        padding:18px 25px;
+    }
+}
+
+@media(max-width:600px){
+
+    #Blogs{
+        padding:120px 20px 40px;
+    }
+
+    #Blogs h1{
+        font-size:1.8rem;
+    }
+
+    p{
+        font-size:1rem;
+    }
+
+    h3{
+        font-size:1.4rem;
+    }
+
+    nav h2{
+        font-size:1.2rem;
+    }
+}
